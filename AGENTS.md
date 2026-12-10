@@ -14,16 +14,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md or `previe
 
 ## Keep
 - Every `id`, `data-8b-section`, `data-8b-motion` and `data-8b-part` (`section:<id>` styles, `scene:<id>` animation).
-- The motion parts `motion-gate` (head: sets `data-8b-live` on `<html>` only with scroll-driven animation support and no reduced motion), `motion-kit` and `motion`, and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
-- Selectors the scripts use:
-  - `section-script:navigation`: `.nav__menu` `.nav__close` `.nav__overlay`
-  - `section-script:opening`: `.rotor`
-  - `section-script:maker`: `.mk-form` `.mk-preview` `data-out` `.m-swatch` `.m-swatch__name` `data-core` `data-price` `data-extra`
-  - `section-script:contact`: `.ct-form` `.ct-status`
-  - `scene-script:opening`: `.op-field` `.op-plate` `.c` `.rotor`
-  - `scene-script:patterns`: `.pt-list` `.is-on`
-  - `scene-script:making`: `.mg-track` `.mg-window` `.mg-stage`
-  - `scene-script:trade`: `.tr-sq`
+- The parts `tokens`, `base`, `system`, `layers`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference)` and `@supports (animation-timeline: view())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
 - `style="--len:N"` = characters in that display line, spaces included: `Inset` is 5.
 - The tile is drawn in CSS from three nested squares, and its colours come from the variables --a (frame) and --b (core) set inline on each tile and swatch; recolour the palette in :root (--color-3 to --color-14 are the glazes) and rename the glazes together in the glaze wall, the pairing notes, the designer swatches (both rows), the designer's default summary, the project captions and the patterns and making texts that name them.
 - Counts the layout and scripts depend on: thirteen glaze tiles on a 7 column wall; a floor of exactly 36 tiles in 6 columns for the patterns section (the checker start comes from nth-child rules for 6 columns, and each tile's flips through the four layouts are timed by its :nth-of-type position in the motion CSS); a 5 by 5 preview floor in the designer; eight tiles on the 3 column puzzle board (each slot's moves are written by its :nth-of-type position in the motion CSS); three size cards (phone CSS places their drawings by nth-child, and the motion kit nests the squares around the middle one); six projects and eight chips placed by --c, --r, --s (desktop) and --mc, --mr, --ms (phone) custom properties on each item. The making track measures its own width, so steps can be added.
@@ -43,7 +34,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md or `previe
 - Instagram and Pinterest links in the footer: now the networks' home pages; owner's target: your profile addresses.
 - Newsletter link in the footer: now mailto: placeholder; owner's target: your newsletter sign-up page.
 - The form in `#maker` (fields `frame`, `core`, `inlay`, `size`) is the tile designer: it has no submit button and sends nothing; `section-script:maker` only updates the preview, the summary and the price on every change and blocks a submit. To take orders, pass the chosen values to your shop or an order form (for example as a query string on the Put it in a sample box link), or keep it as a preview only.
-- The form in `#contact` (fields `name`, `email`, `project`, `area`, `message`) sends nothing; `section-script:contact` handles its submit in the page (read it before you connect a service). Formspree: `action="https://formspree.io/f/<id>"` and `fetch` POST `new FormData(form)` first. Netlify: `data-netlify="true"` and a hidden `form-name`. Or delete it and the script.
+- The form in `#contact` (fields `name`, `email`, `project`, `area`, `message`) sends nothing. Formspree: `action="https://formspree.io/f/<id>"` and `fetch` POST `new FormData(form)` first. Netlify: `data-netlify="true"` and a hidden `form-name`. Or delete it.
 - The name Inset (any letter case); the favicon letter and colours in `<link rel="icon">`.
 - Photos (10, Unsplash: opening 1, making 2, projects 6, samples 1): `src`, no `srcset`/`sizes`, `width`/`height` to the ratio, `alt`, CREDITS.md.
 - `<title>`, meta description, og tags.
