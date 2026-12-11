@@ -1,0 +1,34 @@
+/* scene:making: from the HTML version's <style data-8b-part="scene:making"> block */
+@layer template.scenes {
+@media (prefers-reduced-motion: no-preference) {
+  [data-8b-live] #making { height: 420vh; height: 420svh; }
+  [data-8b-live] #making .mg-stage { position: sticky; top: 0; height: 100vh; height: 100svh; align-content: center; }
+  [data-8b-live] #making .mg-window { overflow: clip; }
+  [data-8b-live] #making .mg-track { display: flex; width: max-content; align-items: stretch; }
+  [data-8b-live] #making .mg-step { width: min(26rem, 34vw); flex: none; }
+}
+@media (prefers-reduced-motion: no-preference) and (max-width: 860px) {
+  [data-8b-live] #making .mg-stage { align-content: start; padding-top: 4.5rem; }
+  [data-8b-live] #making .mg-step { width: 80vw; }
+  [data-8b-live] #making .mg-step figure { aspect-ratio: 16 / 9; }
+}
+}
+@layer template.scenes {
+[data-8b-live] { --ease-cb0991: linear(0, 0.1207, 0.2329, 0.3369, 0.433, 0.5215, 0.6026, 0.6767, 0.744, 0.8048, 0.8594, 0.908, 0.951, 0.9886, 1.0211, 1.0488, 1.072, 1.0909, 1.1059, 1.1171, 1.125, 1.1297, 1.1316, 1.131, 1.128, 1.123, 1.1164, 1.1083, 1.099, 1.0889, 1.0781, 1.0671, 1.056, 1.0452, 1.0349, 1.0254, 1.017, 1.01, 1.0046, 1.0012, 1); }
+[data-8b-live] #making { view-timeline: --making-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #making .mg-track, [data-8b-live] #making .mg-clay--dry, [data-8b-live] #making .mg-clay--wet, [data-8b-live] #making .mg-tile, [data-8b-live] #making .mg-raw--frame, [data-8b-live] #making .mg-raw--core { animation-timeline: --making-t1; animation-fill-mode: both; }
+[data-8b-live] #making .mg-track { animation-name: making-track; animation-range: cover 100vh cover calc(100% - 100vh); animation-timing-function: linear; transform: none; }
+[data-8b-live] #making .mg-clay--dry { animation-name: making-span-mg-l-opacity; animation-range: cover 100vh cover calc(94% - 88vh); animation-timing-function: cubic-bezier(0.3333, 0, 0.6667, 0.3333); }
+[data-8b-live] #making .mg-clay--wet { animation-name: making-span-mg-l-opacity-2; animation-range: cover 100vh cover calc(34% + 32vh); animation-timing-function: linear; }
+[data-8b-live] #making .mg-tile { animation-name: making-div-mg-tile-scale; animation-range: cover calc(2% + 96vh) cover calc(14% + 72vh); animation-timing-function: var(--ease-cb0991); transform: none; }
+[data-8b-live] #making .mg-raw--frame { animation-name: making-span-mg-l-clippath, making-span-mg-l-opacity-3; animation-range: cover calc(40% + 20vh) cover calc(96% - 92vh), cover calc(40% + 20vh) cover calc(94% - 88vh); animation-timing-function: cubic-bezier(0.65, 0, 0.35, 1), cubic-bezier(0.3333, 0, 0.6667, 0.3333); }
+[data-8b-live] #making .mg-raw--core { animation-name: making-span-mg-l-scale, making-span-mg-l-opacity-4; animation-range: cover calc(62% - 24vh) cover calc(72% - 44vh), cover calc(62% - 24vh) cover calc(94% - 88vh); animation-timing-function: var(--ease-cb0991), cubic-bezier(0.3333, 0, 0.6667, 0.3333); transform: none; }
+@keyframes making-track { 0% { translate: 0px 0px; } 100% { translate: var(--mg-travel, 0px) 0px; } }
+@keyframes making-span-mg-l-opacity { 0% { opacity: 1; } 0.2128% { opacity: 1; } 87.234% { opacity: 1; } 100% { opacity: 0; } }
+@keyframes making-span-mg-l-opacity-2 { 0% { opacity: 1; animation-timing-function: linear(0, 0.0494, 0.0975, 0.1444, 0.19, 0.2344, 0.2775, 0.3194, 0.36, 0.3994, 0.4375, 0.4744, 0.51, 0.5444, 0.5775, 0.6094, 0.64, 0.6694, 0.6975, 0.7244, 0.75, 0.7744, 0.7975, 0.8194, 0.84, 0.8594, 0.8775, 0.8944, 0.91, 0.9244, 0.9375, 0.9494, 0.96, 0.9694, 0.9775, 0.9844, 0.99, 0.9944, 0.9975, 0.9994, 1); } 0.5882% { opacity: 1; } 64.7059% { opacity: 1; } 100% { opacity: 0; } }
+@keyframes making-div-mg-tile-scale { 0% { scale: 1.18; } 100% { scale: 1; } }
+@keyframes making-span-mg-l-clippath { 0% { clip-path: inset(0% 0% 100%); } 25% { clip-path: inset(0%); } 99.998% { clip-path: inset(0%); } 100% { clip-path: none; } }
+@keyframes making-span-mg-l-opacity-3 { 0% { opacity: 1; } 25.9259% { opacity: 1; } 77.7778% { opacity: 1; } 100% { opacity: 0; } }
+@keyframes making-span-mg-l-scale { 0% { scale: 0; } 100% { scale: 1; } }
+@keyframes making-span-mg-l-opacity-4 { 0% { opacity: 1; } 31.25% { opacity: 1; } 62.5% { opacity: 1; } 100% { opacity: 0; } }
+}

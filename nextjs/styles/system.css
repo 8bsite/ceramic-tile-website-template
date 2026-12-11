@@ -1,0 +1,53 @@
+/* system: from the HTML version's <style data-8b-part="system"> block */
+@layer template.atoms {
+.m-text { font-family: var(--font-2); font-size: 1.0625rem; font-weight: 400; line-height: 1.6; letter-spacing: 0; text-transform: none; font-style: normal; }
+.m-text-2 { font-family: var(--font-1); font-size: clamp(2rem, 4.2vw, 3.6rem); font-weight: 800; font-stretch: 125%; line-height: 1.02; letter-spacing: -0.02em; text-transform: none; font-style: normal; text-wrap: balance; }
+.m-text-3 { font-family: var(--font-2); font-size: clamp(1.125rem, 1.6vw, 1.3125rem); font-weight: 500; line-height: 1.45; letter-spacing: 0; text-transform: none; font-style: normal; }
+.m-text-4 { font-family: var(--font-1); font-size: .8125rem; font-weight: 700; font-stretch: 125%; line-height: 1.3; letter-spacing: .04em; text-transform: uppercase; font-style: normal; }
+
+.m-btn { position: relative; display: inline-flex; align-items: center; justify-content: center; min-height: 3.25rem; padding: .9rem 1.6rem; overflow: hidden; isolation: isolate; border: 0; background: var(--color-2); color: var(--color-1); font-family: var(--font-1); font-size: .875rem; font-weight: 700; font-stretch: 125%; letter-spacing: .03em; line-height: 1.2; text-transform: uppercase; text-decoration: none; cursor: pointer; }
+.m-btn::before { content: ""; position: absolute; left: 50%; top: 50%; z-index: -1; width: 130%; aspect-ratio: 1; background: var(--color-3); translate: -50% -50%; scale: 0; transition: scale .45s cubic-bezier(.6, 0, .2, 1); }
+.m-btn__label { position: relative; }
+@media (hover: hover) { .m-btn:hover::before { scale: 1; } }
+.m-btn-2 { position: relative; display: inline-flex; align-items: center; justify-content: center; min-height: 3.25rem; padding: .9rem 1.6rem; overflow: hidden; isolation: isolate; border: 3px solid var(--color-2); background: var(--color-1); color: var(--color-2); font-family: var(--font-1); font-size: .875rem; font-weight: 700; font-stretch: 125%; letter-spacing: .03em; line-height: 1.2; text-transform: uppercase; text-decoration: none; cursor: pointer; transition: color .3s; }
+.m-btn-2::before { content: ""; position: absolute; left: 50%; top: 50%; z-index: -1; width: 130%; aspect-ratio: 1; background: var(--color-2); translate: -50% -50%; scale: 0; transition: scale .45s cubic-bezier(.6, 0, .2, 1); }
+.m-btn-2__label { position: relative; }
+@media (hover: hover) { .m-btn-2:hover { color: var(--color-1); } .m-btn-2:hover::before { scale: 1; } }
+.m-link { display: inline-block; padding-bottom: .3em; color: var(--color-2); font-family: var(--font-1); font-size: .8125rem; font-weight: 700; font-stretch: 125%; letter-spacing: .04em; line-height: 1.3; text-transform: uppercase; text-decoration: none; background-image: repeating-linear-gradient(90deg, currentColor 0 .5em, transparent .5em .75em); background-repeat: repeat-x; background-position: 0 100%; background-size: .75em 2px; transition: background-size .25s, background-position .4s cubic-bezier(.2, .7, .2, 1); }
+@media (hover: hover) { .m-link:hover { background-size: .75em .5em; background-position: .75em 100%; } }
+.m-link-2 { display: inline-block; padding-bottom: .3em; color: var(--color-1); font-family: var(--font-1); font-size: .8125rem; font-weight: 700; font-stretch: 125%; letter-spacing: .04em; line-height: 1.3; text-transform: uppercase; text-decoration: none; background-image: repeating-linear-gradient(90deg, currentColor 0 .5em, transparent .5em .75em); background-repeat: repeat-x; background-position: 0 100%; background-size: .75em 2px; transition: background-size .25s, background-position .4s cubic-bezier(.2, .7, .2, 1); }
+@media (hover: hover) { .m-link-2:hover { background-size: .75em .5em; background-position: .75em 100%; } }
+.m-iconbtn { position: relative; display: inline-grid; place-items: center; flex: none; width: 2.75rem; height: 2.75rem; padding: 0; border: 0; background: var(--color-1); color: var(--color-2); box-shadow: var(--shadow-1); cursor: pointer; transition: box-shadow .3s cubic-bezier(.6, 0, .2, 1); }
+.m-iconbtn__glyph { position: relative; width: 1rem; height: 1rem; }
+.m-iconbtn__glyph::before, .m-iconbtn__glyph::after { content: ""; position: absolute; left: 0; top: calc(50% - 1.5px); width: 100%; height: 3px; background: currentColor; transition: rotate .3s, translate .3s; }
+.m-iconbtn__glyph::after { rotate: 90deg; }
+@media (hover: hover) { .m-iconbtn:hover { box-shadow: var(--shadow-2); } }
+
+.m-tile { --a: var(--color-2); --b: var(--color-7); position: relative; display: block; aspect-ratio: 1; background: var(--a); }
+.m-tile__ring { position: absolute; inset: 18%; background: var(--color-1); }
+.m-tile__core { position: absolute; inset: 28.9%; background: var(--b); }
+.m-tile[data-cell="inlay"] .m-tile__core { inset: 14%; }
+.m-tile[data-cell="full"] .m-tile__core { inset: 0; }
+.m-tile[data-cell="solid"] .m-tile__ring { background: var(--a); }
+.m-tile[data-cell="solid"] .m-tile__core { background: var(--a); }
+.m-tile[data-cell="dot"] { background: transparent; }
+.m-tile[data-cell="dot"] .m-tile__ring { background: transparent; }
+.m-tile[data-cell="dot"] .m-tile__core { background: var(--a); }
+.m-tile[data-cell="ring"] .m-tile__core { background: var(--color-1); }
+
+.m-swatch { --a: var(--color-2); position: relative; display: inline-flex; align-items: center; gap: .5rem; cursor: pointer; }
+.m-swatch input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; padding: 0; border: 0; background: transparent; appearance: none; cursor: pointer; }
+.m-swatch input:focus-visible { outline: 3px solid var(--color-3); outline-offset: 3px; }
+.m-swatch__chip { position: relative; width: 2.5rem; height: 2.5rem; flex: none; background: var(--a); }
+.m-swatch__chip::before, .m-swatch__chip::after { content: ""; position: absolute; scale: 0; transition: scale .3s cubic-bezier(.6, 0, .2, 1); }
+.m-swatch__chip::before { inset: 18%; background: var(--color-1); }
+.m-swatch__chip::after { inset: 36%; background: var(--a); transition-delay: .08s; }
+.m-swatch input:checked + .m-swatch__chip::before, .m-swatch input:checked + .m-swatch__chip::after { scale: 1; }
+.m-swatch__name { font-family: var(--font-1); font-size: .75rem; font-weight: 700; font-stretch: 125%; letter-spacing: .04em; line-height: 1.3; text-transform: uppercase; }
+
+.m-field { display: grid; gap: .4rem; }
+.m-field__label { font-family: var(--font-1); font-size: .75rem; font-weight: 700; font-stretch: 125%; letter-spacing: .04em; line-height: 1.3; text-transform: uppercase; }
+.m-field__input { width: 100%; min-height: 3rem; padding: .7rem .85rem; border: 0; border-radius: 0; background: var(--color-1); color: var(--color-2); font-family: var(--font-2); font-size: 1rem; line-height: 1.4; }
+textarea.m-field__input { min-height: 7rem; resize: vertical; }
+.m-field__input:focus-visible { outline: 3px solid var(--color-7); outline-offset: 2px; }
+}

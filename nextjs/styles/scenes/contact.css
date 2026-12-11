@@ -1,0 +1,14 @@
+/* scene:contact: from the HTML version's <style data-8b-part="scene:contact"> block */
+@layer template.scenes {
+[data-8b-live] { --ease-power3-out: linear(0, 0.0963, 0.1855, 0.2679, 0.3439, 0.4138, 0.478, 0.5367, 0.5904, 0.6392, 0.6836, 0.7237, 0.7599, 0.7924, 0.8215, 0.8474, 0.8704, 0.8907, 0.9085, 0.924, 0.9375, 0.9491, 0.959, 0.9674, 0.9744, 0.9802, 0.985, 0.9888, 0.9919, 0.9943, 0.9961, 0.9974, 0.9984, 0.9991, 0.9995, 0.9998, 0.9999, 1, 1, 1, 1); }
+[data-8b-live] #contact { view-timeline: --contact-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #contact .ct-band--t, [data-8b-live] #contact .ct-band--r, [data-8b-live] #contact .ct-band--b, [data-8b-live] #contact .ct-band--l { animation-timeline: --contact-t1; animation-timing-function: var(--ease-power3-out); animation-fill-mode: both; transform: none; }
+[data-8b-live] #contact .ct-band--t { animation-name: contact-span-ct-band-translate; animation-range: cover 15vh cover 59.8276vh; }
+[data-8b-live] #contact .ct-band--r { animation-name: contact-span-ct-band-translate-2; animation-range: cover 21.7241vh cover 66.5517vh; }
+[data-8b-live] #contact .ct-band--b { animation-name: contact-span-ct-band-translate-3; animation-range: cover 28.4483vh cover 73.2759vh; }
+[data-8b-live] #contact .ct-band--l { animation-name: contact-span-ct-band-translate-4; animation-range: cover 35.1724vh cover 80vh; }
+@keyframes contact-span-ct-band-translate { 0% { translate: 0px -100%; } 100% { translate: 0px 0px; } }
+@keyframes contact-span-ct-band-translate-2 { 0% { translate: 100% 0px; } 100% { translate: 0px 0px; } }
+@keyframes contact-span-ct-band-translate-3 { 0% { translate: 0px 100%; } 100% { translate: 0px 0px; } }
+@keyframes contact-span-ct-band-translate-4 { 0% { translate: -100% 0px; } 100% { translate: 0px 0px; } }
+}

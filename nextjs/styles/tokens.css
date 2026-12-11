@@ -1,0 +1,23 @@
+/* tokens: from the HTML version's <style data-8b-part="tokens"> block */
+@layer template.tokens {
+:root {
+  --color-1: #ffffff;
+  --color-2: #0a1a35;
+  --color-3: #b8144a;
+  --color-4: #74152a;
+  --color-5: #c22a26;
+  --color-6: #ef6420;
+  --color-7: #ebb52a;
+  --color-8: #a6772b;
+  --color-9: #17853a;
+  --color-10: #0b4a66;
+  --color-11: #0a4597;
+  --color-12: #0b9ad6;
+  --color-13: #a5c5c9;
+  --color-14: #7a96b4;
+  --font-1: "Pliant", "Pliant Fallback", "Arial Black", Arial, sans-serif;
+  --font-2: "Instrument Sans", "Instrument Sans Fallback", Arial, sans-serif;
+  --shadow-1: inset 0 0 0 2px var(--color-2);
+  --shadow-2: inset 0 0 0 6px var(--color-2);
+}
+}

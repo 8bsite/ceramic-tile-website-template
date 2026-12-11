@@ -1,0 +1,20 @@
+/* section:projects: from the HTML version's <style data-8b-part="section:projects"> block */
+@layer template.sections {
+#projects { padding: clamp(5rem, 9vw, 8rem) clamp(1rem, 4vw, 3.5rem); }
+#projects .pj-head { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 1.5rem 4rem; align-items: end; margin-bottom: clamp(2.5rem, 5vw, 4rem); }
+#projects .pj-wall { container-type: inline-size; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); grid-auto-rows: calc((100cqw - 11 * 10px) / 12); gap: 10px; }
+#projects .pj-item { position: relative; grid-column: var(--c) / span var(--s); grid-row: var(--r) / span var(--s); }
+#projects .pj-item figure { position: relative; height: 100%; overflow: hidden; background: var(--color-13); }
+#projects .pj-item img { width: 100%; height: 100%; object-fit: cover; }
+#projects .pj-item figcaption { position: absolute; left: 0; bottom: 0; display: grid; gap: .2rem; max-width: calc(100% - 1rem); padding: .75rem 1rem .8rem; background: var(--color-1); }
+#projects .pj-item figcaption span:last-child { color: var(--color-10); font-size: .875rem; line-height: 1.35; }
+#projects .pj-chip { grid-column: var(--c); grid-row: var(--r); }
+@media (max-width: 760px) {
+  #projects .pj-head { grid-template-columns: 1fr; }
+  #projects .pj-wall { grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: calc((100cqw - 3 * 8px) / 4); gap: 8px; }
+  #projects .pj-item { grid-column: var(--mc) / span var(--ms); grid-row: var(--mr) / span var(--ms); }
+  #projects .pj-chip { grid-column: var(--mc); grid-row: var(--mr); }
+  #projects .pj-item figcaption { padding: .55rem .7rem; }
+  #projects .pj-item figcaption span:last-child { font-size: .8125rem; }
+}
+}

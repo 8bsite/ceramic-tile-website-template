@@ -1,0 +1,26 @@
+/* section:patterns: from the HTML version's <style data-8b-part="section:patterns"> block */
+@layer template.sections {
+#patterns { position: relative; background: var(--color-1); }
+#patterns .pt-stage { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .9fr); align-items: center; gap: clamp(2rem, 5vw, 5rem); min-height: 100vh; min-height: 100svh; padding: clamp(5rem, 8vw, 6rem) clamp(1rem, 4vw, 3.5rem) 3rem; }
+#patterns .pt-floor { display: grid; grid-template-columns: repeat(6, 1fr); gap: clamp(4px, .7vw, 9px); width: min(100%, 72svh); justify-self: center; perspective: 1400px; }
+#patterns .pt-tile { position: relative; display: block; aspect-ratio: 1; transform-style: preserve-3d; --pt-inv: 0; --pt-out: var(--color-3); --pt-in: var(--color-11); }
+#patterns .pt-tile:is(:nth-child(12n+2), :nth-child(12n+4), :nth-child(12n+6), :nth-child(12n+7), :nth-child(12n+9), :nth-child(12n+11)) { --pt-inv: 1; --pt-out: var(--color-11); --pt-in: var(--color-3); }
+#patterns .pt-face { position: absolute; inset: 0; backface-visibility: hidden; background: var(--pt-out); }
+#patterns .pt-face::before { content: ""; position: absolute; inset: 18%; background: var(--color-1); }
+#patterns .pt-face::after { content: ""; position: absolute; inset: 36%; background: var(--pt-in); }
+#patterns .pt-face--b { transform: rotateY(180deg); background: var(--pt-in); }
+#patterns .pt-face--b::after { background: var(--pt-out); }
+#patterns .pt-text { display: grid; gap: 1.5rem; align-content: center; max-width: 34rem; }
+#patterns .pt-list { display: grid; gap: 0; counter-reset: none; border-top: 2px solid var(--color-2); }
+#patterns .pt-list li { display: grid; grid-template-columns: 1.1rem 8.5rem 1fr; align-items: baseline; gap: .9rem; padding: .7rem 0; border-bottom: 2px solid var(--color-2); }
+#patterns .pt-list li::before { content: ""; width: .8rem; height: .8rem; align-self: center; box-shadow: var(--shadow-1); transition: box-shadow .3s cubic-bezier(.6, 0, .2, 1), background .3s; }
+#patterns .pt-list li.is-on::before { background: var(--color-3); box-shadow: none; }
+#patterns .pt-list .pt-desc { color: var(--color-10); font-size: .9375rem; line-height: 1.4; }
+@media (max-width: 860px) {
+  #patterns .pt-stage { grid-template-columns: 1fr; align-content: center; gap: 1.5rem; padding-top: 4.5rem; }
+  #patterns .pt-floor { width: min(100%, 44svh); }
+  #patterns .pt-text { gap: 1rem; }
+  #patterns .pt-list li { grid-template-columns: .9rem 6.2rem 1fr; gap: .6rem; padding: .4rem 0; }
+  #patterns .pt-list .pt-desc { font-size: .8125rem; }
+}
+}

@@ -1,0 +1,23 @@
+/* scene:samples: from the HTML version's <style data-8b-part="scene:samples"> block */
+@layer template.scenes {
+[data-8b-live] { --ease-power3-inout: linear(0, 0, 0.0001, 0.0003, 0.0008, 0.002, 0.004, 0.0075, 0.0128, 0.0205, 0.0313, 0.0458, 0.0648, 0.0893, 0.12, 0.1582, 0.2048, 0.261, 0.3281, 0.4073, 0.5, 0.5927, 0.672, 0.739, 0.7952, 0.8418, 0.88, 0.9107, 0.9352, 0.9542, 0.9688, 0.9795, 0.9872, 0.9925, 0.996, 0.998, 0.9992, 0.9997, 1, 1, 1); }
+[data-8b-live] #samples .sm-board { view-timeline: --samples-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #samples .sm-board > .sm-slot { animation-timeline: --samples-t1; animation-timing-function: var(--ease-power3-inout); transform: none; }
+[data-8b-live] #samples .sm-board > .sm-slot:nth-of-type(6) { animation-name: samples-move-1, samples-move-10; animation-range: cover calc(0% + 20vh) cover calc(7.2165% + 14.5876vh), cover calc(92.7835% + -49.5876vh) cover calc(100% + -55vh); animation-fill-mode: both, forwards; }
+[data-8b-live] #samples .sm-board > .sm-slot:nth-of-type(8) { animation-name: samples-move-2; animation-range: cover calc(10.3093% + 12.268vh) cover calc(17.5258% + 6.8557vh); animation-fill-mode: both; }
+[data-8b-live] #samples .sm-board > .sm-slot:nth-of-type(4) { animation-name: samples-move-3, samples-move-8; animation-range: cover calc(20.6186% + 4.5361vh) cover calc(27.8351% + -0.8763vh), cover calc(72.1649% + -34.1237vh) cover calc(79.3814% + -39.5361vh); animation-fill-mode: both, forwards; }
+[data-8b-live] #samples .sm-board > .sm-slot:nth-of-type(5) { animation-name: samples-move-4, samples-move-9; animation-range: cover calc(30.9278% + -3.1959vh) cover calc(38.1443% + -8.6082vh), cover calc(82.4742% + -41.8557vh) cover calc(89.6907% + -47.268vh); animation-fill-mode: both, forwards; }
+[data-8b-live] #samples .sm-board > .sm-slot:nth-of-type(3) { animation-name: samples-move-5; animation-range: cover calc(41.2371% + -10.9278vh) cover calc(48.4536% + -16.3402vh); animation-fill-mode: both; }
+[data-8b-live] #samples .sm-board > .sm-slot:nth-of-type(2) { animation-name: samples-move-6; animation-range: cover calc(51.5464% + -18.6598vh) cover calc(58.7629% + -24.0722vh); animation-fill-mode: both; }
+[data-8b-live] #samples .sm-board > .sm-slot:nth-of-type(1) { animation-name: samples-move-7; animation-range: cover calc(61.8557% + -26.3918vh) cover calc(69.0722% + -31.8041vh); animation-fill-mode: both; }
+@keyframes samples-move-1 { 0% { translate: -100% 100%; } 100% { translate: 0% 100%; } }
+@keyframes samples-move-2 { 0% { translate: 0% -100%; } 100% { translate: 0% 0%; } }
+@keyframes samples-move-3 { 0% { translate: 200% 0%; } 100% { translate: 100% 0%; } }
+@keyframes samples-move-4 { 0% { translate: 100% -100%; } 100% { translate: 100% 0%; } }
+@keyframes samples-move-5 { 0% { translate: -100% 0%; } 100% { translate: 0% 0%; } }
+@keyframes samples-move-6 { 0% { translate: -100% 0%; } 100% { translate: 0% 0%; } }
+@keyframes samples-move-7 { 0% { translate: 0% 100%; } 100% { translate: 0% 0%; } }
+@keyframes samples-move-8 { 0% { translate: 100% 0%; } 100% { translate: 0% 0%; } }
+@keyframes samples-move-9 { 0% { translate: 100% 0%; } 100% { translate: 0% 0%; } }
+@keyframes samples-move-10 { 0% { translate: 0% 100%; } 100% { translate: 0% 0%; } }
+}

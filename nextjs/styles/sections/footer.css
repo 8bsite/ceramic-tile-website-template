@@ -1,0 +1,14 @@
+/* section:footer: from the HTML version's <style data-8b-part="section:footer"> block */
+@layer template.sections {
+#footer { container-type: inline-size; padding: clamp(3rem, 6vw, 5rem) clamp(1rem, 4vw, 3.5rem) 1.5rem; background: var(--color-1); }
+#footer .ft-line { display: grid; grid-template-columns: repeat(13, 1fr); gap: 6px; margin-bottom: clamp(2.5rem, 5vw, 4rem); }
+#footer .ft-cols { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 2rem; }
+#footer .ft-col { display: grid; gap: .7rem; align-content: start; justify-items: start; }
+#footer .ft-col p { color: var(--color-10); }
+#footer .ft-word { margin-top: clamp(2.5rem, 6vw, 5rem); font-family: var(--font-1); font-weight: 800; font-stretch: 125%; line-height: .8; letter-spacing: -0.03em; font-size: min(40cqw, 100cqw / (var(--len) * .55)); white-space: nowrap; }
+#footer .ft-legal { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 2rem; margin-top: 1.5rem; padding-top: 1rem; border-top: 2px solid var(--color-2); color: var(--color-10); font-size: .875rem; }
+@media (max-width: 860px) {
+  #footer .ft-cols { grid-template-columns: 1fr 1fr; }
+  #footer .ft-line { gap: 3px; }
+}
+}

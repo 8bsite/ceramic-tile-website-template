@@ -27,7 +27,7 @@ Then fill in the angle brackets and give your agent this prompt:
 Read AGENTS.md, then edit index.html. Make this the site for <my tile or ceramics business: name, city, products, colour or size options with prices per square metre, sample and trade terms, showroom, how people enquire>. Replace first the brand name, the footer wordmark's len, the glaze names, prices, specs and contacts. Keep the section ids, the data-price, data-extra and data-core attributes, the counts AGENTS.md lists, the gate script and the data-8b attributes; add no animation library. Never invent prices, specs, firing claims or contacts; ask me.
 ```
 
-Used as a ceramic tile website template, then handed to Claude Code, Cursor or Codex, vibe coding depends on facts only the maker holds: glaze names, the price per square metre for each size, inlay extras, trade terms, lead times and showroom details. The agent should rename the glazes in the wall, both swatch rows, the pairing notes and the captions, update the footer wordmark's len, keep the data-price, data-extra and data-core attributes and invent no prices or specs. Codex CLI picks up AGENTS.md unprompted, as [the Codex walkthrough](https://8b.com/templates/for-codex/) notes.
+Used as a ceramic tile website template, then handed to Claude Code, Cursor or Codex, vibe coding depends on facts only the maker holds: glaze names, the price per square metre for each size, inlay extras, trade terms, lead times and showroom details. The agent should rename the glazes in the wall, both swatch rows, the pairing notes and the captions, update the footer wordmark's len, keep the data-price, data-extra and data-core attributes and invent no prices or specs. Codex CLI picks up AGENTS.md unprompted, as the guide to a [Codex website example](https://8b.com/templates/for-codex/) says.
 
 No agent? Click **[Use this template](https://github.com/new?template_name=ceramic-tile-website-template&template_owner=8bsite)**, edit `index.html` on GitHub and turn on **Settings > Pages**.
 
@@ -84,6 +84,15 @@ This is the right base when the product is one custom item with colour and size 
 
 - Replace what is marked `data-8b-placeholder` (social preview image, favicon, form, phone, email, social) and the invented demo facts; [AGENTS.md](AGENTS.md) lists them.
 - The form sends nothing yet: connect it to Formspree or Netlify Forms, or remove it.
+
+## Next.js version
+
+The same page as a Next.js 16 project (React 19, TypeScript, Tailwind CSS v4 set up, static export) is in [`nextjs/`](nextjs/), with its own README.md and AGENTS.md:
+
+```bash
+npx degit 8bsite/ceramic-tile-website-template/nextjs my-site
+cd my-site && npm install && npm run dev
+```
 
 ## Tech
 

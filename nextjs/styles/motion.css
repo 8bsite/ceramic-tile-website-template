@@ -1,0 +1,13 @@
+/* motion: from the HTML version's <style data-8b-part="motion"> block */
+@layer template.scenes {
+[data-8b-live] { --ease-power3-out: linear(0, 0.0963, 0.1855, 0.2679, 0.3439, 0.4138, 0.478, 0.5367, 0.5904, 0.6392, 0.6836, 0.7237, 0.7599, 0.7924, 0.8215, 0.8474, 0.8704, 0.8907, 0.9085, 0.924, 0.9375, 0.9491, 0.959, 0.9674, 0.9744, 0.9802, 0.985, 0.9888, 0.9919, 0.9943, 0.9961, 0.9974, 0.9984, 0.9991, 0.9995, 0.9998, 0.9999, 1, 1, 1, 1); --ease-6a9d03: linear(0, 0.1254, 0.2419, 0.3497, 0.4492, 0.5406, 0.6243, 0.7005, 0.7696, 0.8318, 0.8875, 0.9369, 0.9804, 1.0182, 1.0507, 1.0781, 1.1008, 1.119, 1.1331, 1.1433, 1.15, 1.1534, 1.1539, 1.1517, 1.1472, 1.1406, 1.1323, 1.1225, 1.1116, 1.0998, 1.0875, 1.0749, 1.0624, 1.0502, 1.0387, 1.0281, 1.0188, 1.011, 1.0051, 1.0013, 1); }
+[data-8b-live] [data-8b-motion~="step"] { animation-name: motion-step-clippath; animation-duration: 0.7s; animation-delay: 0s; animation-timing-function: cubic-bezier(0.65, 0, 0.35, 1); animation-fill-mode: both; animation-play-state: paused; }
+[data-8b-live] [data-8b-motion~="step"].is-in { animation-play-state: running; }
+[data-8b-live] [data-8b-motion~="pour"] .m-tile__ring { animation-name: motion-pour-m-tile-ring-scale; animation-duration: 0.55s; animation-delay: calc(0s + var(--pour-delay, 0s)); animation-timing-function: var(--ease-power3-out); animation-fill-mode: both; animation-play-state: paused; transform: none; }
+[data-8b-live] [data-8b-motion~="pour"].is-in .m-tile__ring { animation-play-state: running; }
+[data-8b-live] [data-8b-motion~="pour"] .m-tile__core { animation-name: motion-pour-m-tile-core-scale; animation-duration: 0.45s; animation-delay: calc(0.2s + var(--pour-delay, 0s)); animation-timing-function: var(--ease-6a9d03); animation-fill-mode: both; animation-play-state: paused; transform: none; }
+[data-8b-live] [data-8b-motion~="pour"].is-in .m-tile__core { animation-play-state: running; }
+@keyframes motion-step-clippath { 0% { clip-path: inset(0% 100% 0% 0%); } 99.998% { clip-path: inset(0%); } 100% { clip-path: none; } }
+@keyframes motion-pour-m-tile-ring-scale { 0% { scale: 0; } 100% { scale: 1; } }
+@keyframes motion-pour-m-tile-core-scale { 0% { scale: 0; } 0.002% { scale: 0.0012; } 100% { scale: 1; } }
+}

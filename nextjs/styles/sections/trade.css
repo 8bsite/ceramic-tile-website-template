@@ -1,0 +1,37 @@
+/* section:trade: from the HTML version's <style data-8b-part="section:trade"> block */
+@layer template.sections {
+#trade { padding: clamp(5rem, 9vw, 8rem) clamp(1rem, 4vw, 3.5rem); background: var(--color-1); }
+#trade .tr-head { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 1.5rem 4rem; align-items: end; margin-bottom: clamp(2.5rem, 5vw, 4rem); }
+#trade .tr-head > div { display: grid; gap: 1.25rem; justify-items: start; }
+#trade .tr-sizes { position: relative; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1rem, 3vw, 3rem); }
+#trade .tr-size { display: grid; gap: 1.2rem; align-content: start; }
+#trade .tr-box { display: grid; place-items: center; height: clamp(10rem, 22vw, 17rem); }
+#trade .tr-sq { width: calc(clamp(10rem, 22vw, 17rem) * var(--k)); aspect-ratio: 1; }
+#trade .tr-sq--20 { border: clamp(18px, 3vw, 30px) solid var(--color-10); }
+#trade .tr-sq--15 { border: clamp(10px, 1.4vw, 16px) solid var(--color-7); }
+#trade .tr-sq--10 { background: var(--color-3); }
+#trade .tr-size h3 { padding-bottom: .8rem; border-bottom: 2px solid var(--color-2); font-size: clamp(1.4rem, 2.2vw, 2rem); }
+#trade .tr-specs { display: grid; grid-template-columns: auto 1fr; gap: .45rem 1rem; }
+#trade .tr-specs dt { color: var(--color-10); }
+#trade .tr-specs dd { text-align: right; font-weight: 600; }
+@media (max-width: 860px) {
+  #trade .tr-head { grid-template-columns: 1fr; }
+  #trade .tr-sizes { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 .75rem; }
+  #trade .tr-size { display: contents; }
+  #trade .tr-box { grid-row: 1; height: 7rem; margin-bottom: 2rem; }
+  #trade .tr-size:nth-child(1) .tr-box { grid-column: 1; }
+  #trade .tr-size:nth-child(2) .tr-box { grid-column: 2; }
+  #trade .tr-size:nth-child(3) .tr-box { grid-column: 3; }
+  #trade .tr-size h3, #trade .tr-specs { grid-column: 1 / -1; }
+  #trade .tr-size h3 { margin-bottom: 1rem; }
+  #trade .tr-specs { margin-bottom: 2.5rem; }
+  #trade .tr-sq { width: calc(7rem * var(--k)); }
+  #trade .tr-sq--20 { border-width: 14px; }
+  #trade .tr-sq--15 { border-width: 9px; }
+}
+@media (max-width: 389px) {
+  #trade .tr-sq { width: calc(min(7rem, 100%) * var(--k)); }
+  #trade .tr-sq--20 { border-width: 11px; }
+  #trade .tr-sq--15 { border-width: 7px; }
+}
+}

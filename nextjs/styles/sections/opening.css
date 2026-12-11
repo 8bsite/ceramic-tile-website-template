@@ -1,0 +1,74 @@
+/* section:opening: from the HTML version's <style data-8b-part="section:opening"> block */
+@layer template.sections {
+#opening { position: relative; container-type: inline-size; --cols: 16; --band: 1; --nav: 4rem; }
+#opening .op-field { position: sticky; top: 0; z-index: 0; display: grid; grid-template-columns: repeat(var(--cols), 1fr); align-content: start; height: 100vh; height: 100svh; padding-top: var(--nav); overflow: hidden; contain: layout paint; --cols: 16; --band: 1; }
+#opening .c { position: relative; display: block; aspect-ratio: 1; padding: 7%; background: var(--a) content-box; }
+#opening .c::before, #opening .c::after { content: ""; position: absolute; }
+#opening .c::before { inset: 22.5%; background: var(--color-1); }
+#opening .c::after { inset: 38.4%; background: var(--b); }
+#opening .c.i::after { inset: 30.2%; }
+#opening .c.s::before, #opening .c.s::after { content: none; }
+#opening .c.d { background: none; }
+#opening .c.d::before { content: none; }
+#opening .c.d::after { background: var(--a); }
+#opening .c.r::after { content: none; }
+#opening .a2 { --a: var(--color-2); } #opening .a3 { --a: var(--color-3); } #opening .a4 { --a: var(--color-4); } #opening .a5 { --a: var(--color-5); } #opening .a6 { --a: var(--color-6); } #opening .a7 { --a: var(--color-7); } #opening .a8 { --a: var(--color-8); }
+#opening .a9 { --a: var(--color-9); } #opening .a10 { --a: var(--color-10); } #opening .a11 { --a: var(--color-11); } #opening .a12 { --a: var(--color-12); } #opening .a13 { --a: var(--color-13); } #opening .a14 { --a: var(--color-14); }
+#opening .b2 { --b: var(--color-2); } #opening .b3 { --b: var(--color-3); } #opening .b4 { --b: var(--color-4); } #opening .b5 { --b: var(--color-5); } #opening .b6 { --b: var(--color-6); } #opening .b7 { --b: var(--color-7); } #opening .b8 { --b: var(--color-8); }
+#opening .b9 { --b: var(--color-9); } #opening .b10 { --b: var(--color-10); } #opening .b11 { --b: var(--color-11); } #opening .b12 { --b: var(--color-12); } #opening .b13 { --b: var(--color-13); } #opening .b14 { --b: var(--color-14); }
+#opening .rotor { position: relative; grid-column: 12 / span 2; grid-row: 3 / span 2; }
+#opening .rotor--2 { grid-column: 14 / span 2; grid-row: 7 / span 2; }
+#opening .rotor .c { position: absolute; left: 0; top: 0; width: 50%; }
+#opening .op-screen { position: relative; z-index: 1; min-height: 100vh; min-height: 100svh; }
+#opening .op-screen--1 { margin-top: -100vh; margin-top: -100svh; padding: calc(var(--nav) + 100cqw / var(--cols)) 0 calc(100cqw / var(--cols)) calc(100cqw / var(--cols)); }
+#opening .op-plate { width: calc(100cqw / var(--cols) * 8); min-height: calc(100cqw / var(--cols) * 6); padding: calc(100cqw / var(--cols) * .5); background: var(--color-1); display: flex; flex-direction: column; justify-content: center; gap: 1.5rem; }
+#opening .op-title { font-size: clamp(2.2rem, 4.5cqw, 4.1rem); line-height: .98; }
+#opening .op-intro { max-width: 34rem; }
+#opening .op-actions { display: flex; flex-wrap: wrap; gap: .75rem 1rem; align-items: center; }
+#opening .op-screen--2 { display: grid; padding: calc(100cqw / var(--cols) * var(--band) * 1.3); }
+#opening .op-core { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .9fr); align-items: center; gap: clamp(1.5rem, 4cqw, 4rem); padding: clamp(1.5rem, 4cqw, 4rem); background: var(--color-2); color: var(--color-1); }
+#opening .op-core__text { display: grid; gap: 1.4rem; justify-items: start; max-width: 34rem; }
+#opening .op-core__title { font-size: clamp(2rem, 4cqw, 3.5rem); }
+#opening .op-core :focus-visible { outline-color: var(--color-7); }
+#opening .op-core__photo { width: 100%; max-height: calc(100svh - 100cqw / var(--cols) * 2.6 - 8rem); aspect-ratio: 1; justify-self: end; background: var(--color-13); overflow: hidden; }
+#opening .op-core__photo img { width: 100%; height: 100%; object-fit: cover; }
+@media (max-width: 1100px) {
+  #opening, #opening .op-field { --cols: 12; }
+  #opening .rotor { grid-column: 9 / span 2; grid-row: 2 / span 2; }
+  #opening .rotor--2 { grid-column: 11 / span 2; grid-row: 6 / span 2; }
+  #opening .op-plate { width: calc(100cqw / var(--cols) * 7); }
+}
+@media (max-width: 760px) {
+  #opening, #opening .op-field { --cols: 8; --band: .62; --nav: 3.5rem; }
+  #opening .rotor { grid-column: 2 / span 2; grid-row: 14 / span 2; }
+  #opening .rotor--2 { grid-column: 6 / span 2; grid-row: 13 / span 2; }
+  #opening .op-field > .c:nth-child(n+147) { display: none; }
+  #opening .op-screen--1 { padding: calc(var(--nav) + 100cqw / var(--cols)) 0 0; }
+  #opening .op-plate { width: 100%; min-height: 0; padding: 1.75rem 1.25rem; gap: 1.25rem; }
+  #opening .op-title { font-size: clamp(2rem, 10cqw, 2.75rem); }
+  #opening .op-core { grid-template-columns: 1fr; align-content: center; gap: 1.5rem; padding: 1.5rem 1.25rem; }
+  #opening .op-core__photo { justify-self: stretch; max-height: none; aspect-ratio: 4 / 3; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  #opening .c::before, #opening .c::after { animation: op-pour .6s cubic-bezier(.3, .7, .2, 1) backwards; }
+  #opening .c:nth-child(3n+1)::after { animation-delay: .12s; }
+  #opening .c:nth-child(3n+2)::after { animation-delay: .24s; }
+  #opening .c:nth-child(4n+1)::before { animation-delay: .08s; }
+  #opening .c:nth-child(4n+3)::before { animation-delay: .16s; }
+  #opening .op-title, #opening .op-intro { animation: op-rise .7s cubic-bezier(.2, .7, .2, 1) backwards; }
+  #opening .op-intro { animation-delay: .08s; }
+  #opening .rotor .c { animation: op-rotor 6.6s cubic-bezier(.65, 0, .35, 1) infinite; }
+  #opening .rotor .c:nth-child(2) { animation-delay: -4.4s; }
+  #opening .rotor .c:nth-child(3) { animation-delay: -2.2s; }
+  #opening .rotor.is-paused .c { animation-play-state: paused; }
+}
+@keyframes op-pour { from { scale: 0; } }
+@keyframes op-rise { from { translate: 0 .35em; } }
+@keyframes op-rotor {
+  0% { translate: 0 0; }
+  5%, 25% { translate: 0 100%; }
+  30%, 50% { translate: 100% 100%; }
+  55%, 75% { translate: 100% 0; }
+  80%, 100% { translate: 0 0; }
+}
+}
