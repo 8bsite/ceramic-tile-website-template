@@ -10,7 +10,7 @@ Ceramic tile website template as one free HTML file, for a tile maker or ceramic
 
 <p align="center"><a href="https://8bsite.github.io/ceramic-tile-website-template/"><img src="previews/scroll.gif" alt="Ceramic tile website template: scrolling through the first sections" width="40%"></a><br><sub>Scroll animation</sub></p>
 
-## Use it with Claude Code, Cursor or Codex
+## Use it with Claude Code, Codex, GitHub Copilot or Cursor (Grok Build)
 
 Download the four files into your project folder (`curl.exe` in Windows PowerShell):
 
@@ -73,8 +73,8 @@ Yes. A single HTML file released under the MIT licence, with CSS and scripts inl
 **Do the tile designer and the contact form send anything?**  
 No. The designer changes the preview floor, the one-line summary and the price shown, the size price plus the inlay extra, and its sample box button only jumps to the samples section. The form checks the required fields, thanks and resets. Connect your shop, Formspree or Netlify Forms first; AGENTS.md lists the steps.
 
-**Do the glaze wall and tile floors still work in Firefox or with reduced motion?**  
-Yes, in its finished layout. Firefox today, any other browser lacking CSS scroll-driven animation support, and people who ask for reduced motion get a whole tile field, a floor resting in Checker, making steps in a grid, a sample board in colour order and native scrolling. Firefox keeps the tile pour on load and the two small loops.
+**Do the glaze wall and tile floors still work in older browsers or with reduced motion?**  
+Yes, in its finished layout. Any browser lacking CSS scroll-driven animation support, and people who ask for reduced motion get a whole tile field, a floor resting in Checker, making steps in a grid, a sample board in colour order and native scrolling. Older browsers keep the tile pour on load and the two small loops.
 
 ## Is it the right base?
 
@@ -96,9 +96,9 @@ cd my-site && npm install && npm run dev
 
 ## Tech
 
-No JavaScript libraries: CSS scroll-driven animations and a small inline motion script with its own smooth wheel scrolling, 239 KB, no build step. Chrome and Edge 111+, Safari 16.2+, Firefox 121+ (it uses color-mix(), container query units, :has(), cascade layers, small/dynamic viewport units). Without scroll-driven animations (Firefox today) the scroll motion and the smooth wheel are off and each section shows its finished layout (a load-in or a loop may still play); with "reduce motion" on, the page is complete and nothing moves on its own (hover effects stay).
+No JavaScript libraries: CSS scroll-driven animations and a small inline motion script with its own smooth wheel scrolling, 239 KB, no build step. Chrome and Edge 111+, Safari 16.2+, Firefox 121+ (it uses color-mix(), container query units, :has(), cascade layers, small/dynamic viewport units). The scroll motion plays in Chrome and Edge 138+, Safari 26.2+ and Firefox 159+; in older browsers the scroll motion and the smooth wheel are off and each section shows its finished layout (a load-in or a loop may still play); with "reduce motion" on, the page is complete and nothing moves on its own (hover effects stay).
 
-A GSAP build of the same page is [`index.gsap.html`](index.gsap.html): GSAP 3.13.0, ScrollTrigger, Lenis 1.3.27 from jsDelivr, 115 KB; its scroll motion also plays in Firefox. Use one of the two files.
+A GSAP build of the same page is [`index.gsap.html`](index.gsap.html): GSAP 3.13.0, ScrollTrigger, Lenis 1.3.27 from jsDelivr, 115 KB; its scroll motion also plays in older browsers. Use one of the two files.
 
 ## License
 
